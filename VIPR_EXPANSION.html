@@ -1,0 +1,363 @@
+<title>Can 40 become more?</title>
+<style>
+:root{--paper:#f6f5f1;--card:#fff;--ink:#1b232c;--muted:#6c7681;--faint:#98a0a8;
+  --line:#e4e1d8;--line2:#d7d3c8;--wire:#b8bcc2;--teal:#0f766e;--tealsoft:#e6f2f0;
+  --magenta:#bc2a6e;--magsoft:#fbe9f1;--shadow:0 1px 2px rgba(30,40,50,.05),0 4px 16px rgba(30,40,50,.06);}
+@media (prefers-color-scheme:dark){:root{--paper:#14161a;--card:#1b1e23;--ink:#e8e6e1;--muted:#98a0a8;
+  --faint:#6c7681;--line:#2a2e35;--line2:#343941;--wire:#4a5058;--teal:#5eead4;--tealsoft:#0f2e2a;
+  --magenta:#f472b6;--magsoft:#3a1526;--shadow:0 1px 2px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25);}}
+:root[data-theme=dark]{--paper:#14161a;--card:#1b1e23;--ink:#e8e6e1;--muted:#98a0a8;--faint:#6c7681;
+  --line:#2a2e35;--line2:#343941;--wire:#4a5058;--teal:#5eead4;--tealsoft:#0f2e2a;--magenta:#f472b6;--magsoft:#3a1526;}
+:root[data-theme=light]{--paper:#f6f5f1;--card:#fff;--ink:#1b232c;--muted:#6c7681;--faint:#98a0a8;
+  --line:#e4e1d8;--line2:#d7d3c8;--wire:#b8bcc2;--teal:#0f766e;--tealsoft:#e6f2f0;--magenta:#bc2a6e;--magsoft:#fbe9f1;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;padding-bottom:70px}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.apphead{max-width:1520px;margin:0 auto;padding:28px 40px 0;position:relative}
+.themebtn{position:absolute;top:26px;right:40px;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);cursor:pointer;
+  font-size:15px;line-height:1;box-shadow:var(--shadow)}
+.themebtn:hover{color:var(--teal);border-color:var(--teal)}
+@media(max-width:700px){.themebtn{right:16px;top:22px}}
+.eyebrow{font:650 11px/1 ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:26px;margin:9px 0 6px;letter-spacing:-.015em;font-weight:750}
+.lede{color:var(--muted);font-size:14px;max-width:900px}
+.tabs{display:flex;gap:8px;margin:18px 0 4px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.tab{font:640 13.5px/1 inherit;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;
+  padding:11px 10px;cursor:pointer;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.tab .n{font:800 11px/1 ui-monospace,monospace;width:20px;height:20px;border-radius:50%;
+  background:var(--line2);color:var(--card);display:flex;align-items:center;justify-content:center}
+.tab:hover{color:var(--ink)} .tab.on{color:var(--teal);border-bottom-color:var(--teal)}
+.tab.on .n{background:var(--teal);color:var(--paper)}
+.page{display:none;max-width:1520px;margin:0 auto;padding:8px 40px 30px} .page.on{display:block}
+.psub{color:var(--muted);font-size:13.5px;margin:12px 0 14px;max-width:95ch}
+h2{font-size:20px;margin:30px 0 6px;font-weight:730}
+h3{font-size:15.5px;margin:22px 0 5px;font-weight:700}
+p{margin:9px 0;max-width:95ch}
+/* funnel */
+.funnel{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin:16px 0 6px}
+.fstep{flex:1 1 160px;background:var(--card);border:1px solid var(--line2);border-radius:14px;
+  padding:14px 16px;box-shadow:var(--shadow);position:relative}
+.fstep .lbl{font:700 10px/1 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--faint)}
+.fstep .big{font:800 26px/1.1 inherit;letter-spacing:-.02em;margin:8px 0 3px}
+.fstep .sub{font-size:12.5px;color:var(--muted)}
+.fstep .note{font-size:11.5px;color:var(--faint);margin-top:7px;border-top:1px dashed var(--line);padding-top:6px}
+.farrow{display:flex;align-items:center;justify-content:center;flex:0 0 34px;color:var(--wire);font-size:19px}
+.fstep.keep{border-left:3px solid var(--teal)} .fstep.cut{border-left:3px solid var(--magenta)}
+/* lanes */
+.lanes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0}
+.lane{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--wire);
+  border-radius:12px;padding:13px 15px;box-shadow:var(--shadow)}
+.lane h4{margin:0 0 8px;font:700 13.5px inherit}
+.lchip{font:600 12px inherit;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--wire);
+  border-radius:7px;padding:6px 9px;margin:5px 0;display:flex;gap:8px;align-items:baseline;cursor:pointer}
+.lchip:hover{background:var(--tealsoft)}
+.lchip .cn{font:800 10px ui-monospace,monospace;color:var(--faint);flex:0 0 auto}
+.lane .note{font-size:11.5px;color:var(--muted);margin-top:9px;border-top:1px dashed var(--line);padding-top:7px}
+/* step cards */
+.trackwrap{position:relative;margin-top:8px}
+.track{display:flex;gap:0;overflow-x:auto;padding:6px 2px 18px;scroll-behavior:smooth}
+.card{flex:0 0 372px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.topbar{height:4px}
+.inner{padding:15px 17px 17px;display:flex;flex-direction:column;height:100%}
+.chd{display:flex;gap:7px;align-items:center;margin-bottom:9px}
+.cnum,.cphase{font:800 10px/1 ui-monospace,monospace;letter-spacing:.08em;padding:4px 8px;border-radius:20px}
+.ctitle{font:730 16px/1.3 inherit;margin-bottom:6px;letter-spacing:-.01em}
+.cwhat{font-size:13px;color:var(--muted);margin-bottom:11px}
+.io{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:10px}
+.io .row{padding:8px 11px} .io .row.in{background:var(--tealsoft)} .io .row.out{background:var(--magsoft)}
+.io .lab{font:700 9px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:4px}
+.io ul{margin:0;padding-left:15px} .io li{font:11.5px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.arrowmid{text-align:center;color:var(--wire);font-size:10px;line-height:1;padding:1px}
+.sect{font:700 9px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:8px 0 5px}
+.tools{display:flex;flex-wrap:wrap;gap:5px}
+.tool{font:600 11px ui-monospace,monospace;background:var(--paper);border:1px solid var(--line);
+  border-radius:6px;padding:3px 7px;color:var(--ink)}
+.nums{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.pill{font:11.5px ui-monospace,monospace;background:var(--paper);border:1px solid var(--line);
+  border-radius:20px;padding:3px 9px;color:var(--muted)}
+.pill b{color:var(--ink)}
+.sig{margin-top:auto;padding:10px 12px;border-radius:9px;font-size:12.5px}
+.sig .lab{display:block;font:700 9px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.cav{margin-top:8px;padding:9px 12px;border-radius:9px;font-size:12px;background:var(--magsoft);color:var(--ink)}
+.cav .lab{display:block;font:700 9px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--magenta);margin-bottom:4px}
+.link{flex:0 0 30px;display:flex;align-items:center;justify-content:center}
+.navrow{display:flex;gap:6px;align-items:center;margin:10px 0 2px}
+.nav{border:1px solid var(--line2);background:var(--card);border-radius:8px;width:30px;height:30px;
+  cursor:pointer;color:var(--muted);font-size:14px}
+.nav:hover{color:var(--teal);border-color:var(--teal)}
+.hint{font:11.5px ui-monospace,monospace;color:var(--faint)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 4px}
+.fbtn{font:600 12px inherit;padding:5px 11px;border-radius:20px;border:1px solid var(--line);
+  background:var(--card);color:var(--muted);cursor:pointer}
+.fbtn.on{color:#fff;font-weight:700}
+/* tables */
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+th{font:700 10px ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+td.num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+tbody tr:hover{background:var(--tealsoft)}
+.callout{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);
+  border-radius:12px;padding:14px 17px;margin:16px 0;font-size:13.5px;box-shadow:var(--shadow)}
+.callout.warn{border-left-color:var(--magenta)}
+.vtag{font:700 9.5px ui-monospace,monospace;letter-spacing:.08em;padding:2px 8px;border-radius:20px;white-space:nowrap}
+footer{max-width:1520px;margin:40px auto 0;padding:18px 40px 0;border-top:1px solid var(--line);
+  color:var(--muted);font-size:13px}
+@media(max-width:700px){.apphead,.page,footer{padding-left:16px;padding-right:16px}.card{flex-basis:300px}}
+</style>
+<div class="apphead">
+<button class="themebtn" id="themebtn" title="Toggle light / dark">◑</button>
+<div class="eyebrow">Doudna Lab · VIPR satellite hunt · expansion attempt · 2026-08-05</div>
+<h1>Can 40 become more?</h1>
+<div class="lede">The 40 vipr-less satellite vrRNAs were never a count of how many exist — they are the intersection of the vrRNA detector with the satellite finder, so they inherit every filter of both. This tests each filter against a matched null to find which were too strong. <b>One was.</b> The answer is <b>40 → 42 loci</b>, and the reason it is not larger turns out not to be a filter problem at all.</div>
+<div class="tabs"><button class="tab on" data-p="map"><span class="n">1</span>Overview</button><button class="tab" data-p="steps"><span class="n">2</span>Step-by-step</button><button class="tab" data-p="filters"><span class="n">3</span>Filter audit</button></div></div>
+<section class="page on" id="map">
+<div class="psub">Left to right: the corpus, what each filter removes, and where the real ceiling sits. Green keeps, magenta cuts. Click a step in the lanes below to jump to its card.</div>
+<div class="funnel"><div class="fstep keep">
+<div class="lbl">satellite corpus</div><div class="big">239</div>
+<div class="sub">att-core-called elements</div>
+<div class="note">all <i>Escherichia</i> / <i>Shigella</i></div></div><div class="farrow">→</div><div class="fstep cut">
+<div class="lbl">carry any array</div><div class="big">62</div>
+<div class="sub">beat their own shuffle, p&lt;0.05</div>
+<div class="note">includes 8-unit noise</div></div><div class="farrow">→</div><div class="fstep keep">
+<div class="lbl">array ≥ 9 units</div><div class="big">42</div>
+<div class="sub">the real ceiling</div>
+<div class="note">below 9, real ≈ shuffle</div></div><div class="farrow">→</div><div class="fstep cut">
+<div class="lbl">tail h≤7 (old cut)</div><div class="big">40</div>
+<div class="sub">the original set</div>
+</div><div class="farrow">→</div><div class="fstep keep">
+<div class="lbl">tail h≤8 (relaxed)</div><div class="big">42</div>
+<div class="sub">+2 loci, +1 architecture</div>
+<div class="note">VAR017 · VAR018</div></div><div class="farrow">→</div><div class="fstep keep">
+<div class="lbl">no vipr, no vap</div><div class="big">42</div>
+<div class="sub">verified by the same method</div>
+<div class="note">0 vipr hits over 103 CDS</div></div></div>
+<div class="lanes"><div class="lane" style="border-top-color:#0891b2">
+<h4 style="color:#0891b2">Frame the question</h4>
+<div class="lchip" onclick="goStep(0)"><span class="cn">01</span><span>Notice what 40 actually is</span></div>
+<div class="note">40 is an intersection, not a measurement</div></div><div class="lane" style="border-top-color:#2563eb">
+<h4 style="color:#2563eb">Scan array-first</h4>
+<div class="lchip" onclick="goStep(1)"><span class="cn">02</span><span>Scan all 239 directly</span></div><div class="lchip" onclick="goStep(2)"><span class="cn">03</span><span>Fix the null first</span></div>
+<div class="note">separates &#x27;no vrRNA&#x27; from &#x27;tail model could not see it&#x27;</div></div><div class="lane" style="border-top-color:#bc2a6e">
+<h4 style="color:#bc2a6e">Audit each filter</h4>
+<div class="lchip" onclick="goStep(3)"><span class="cn">04</span><span>Unit threshold</span></div><div class="lchip" onclick="goStep(4)"><span class="cn">05</span><span>Tail cut</span></div><div class="lchip" onclick="goStep(5)"><span class="cn">06</span><span>att core</span></div><div class="lchip" onclick="goStep(6)"><span class="cn">07</span><span>gap 0</span></div>
+<div class="note">one of four was too strong</div></div><div class="lane" style="border-top-color:#059669">
+<h4 style="color:#059669">Verify</h4>
+<div class="lchip" onclick="goStep(7)"><span class="cn">08</span><span>vipr/vap on the new two</span></div><div class="lchip" onclick="goStep(8)"><span class="cn">09</span><span>Reject the 20 that fail</span></div>
+<div class="note">significance is necessary, not sufficient</div></div></div>
+</section><section class="page" id="steps">
+<div class="psub">Nine steps, in order. Every count was produced by the script named on the card. Filter by phase, or scroll with shift+wheel / arrow keys.</div>
+<div class="filters"><button class="fbtn on" data-group="phase" data-val="all" data-c="#1b232c">all steps</button><button class="fbtn" data-group="phase" data-val="Frame" data-c="#0891b2">Frame</button><button class="fbtn" data-group="phase" data-val="Scan" data-c="#2563eb">Scan</button><button class="fbtn" data-group="phase" data-val="Filter audit" data-c="#bc2a6e">Filter audit</button><button class="fbtn" data-group="phase" data-val="Verify" data-c="#059669">Verify</button></div>
+<div class="navrow"><button class="nav" id="prev">‹</button><button class="nav" id="next">›</button>
+<span class="hint">scroll ↔ · shift+wheel · ← →</span></div>
+<div class="trackwrap"><div class="track" id="track"><div class="card" id="card0" data-phase="Frame">
+<div class="topbar" style="background:#0891b2"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#e1f3f8;color:#0891b2">01</span>
+<span class="cphase" style="background:#e1f3f8;color:#0891b2">Frame</span></div>
+<div class="ctitle">Notice what 40 actually is</div>
+<div class="cwhat">The 40 is not a measurement of how many satellites carry a vrRNA. It is the <b>intersection</b> of two prior results: the 165 anchor-free loci, and the 239 att-core-called satellites. So it inherits every filter of the vrRNA detector — most importantly the tail covariance model.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>cm_hunt_candidates.tsv (165 loci)</li><li>satellites_final.tsv (239 elements)</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>the hypothesis: 40 is CM-limited, not biology-limited</li></ul></div></div>
+
+<div class="sect">Tools</div><div class="tools"><span class="tool">reasoning</span></div>
+
+<div class="nums"><span class="pill">165 anchor-free loci <b>165</b></span><span class="pill">239 satellites <b>239</b></span><span class="pill">intersection <b>40</b></span></div>
+<div class="sig" style="background:#e1f3f8"><span class="lab" style="color:#0891b2">Why it matters</span>The audit showed the tail CM is close to an exact 32-mer lookup — 158 of 165 discovery loci match its own training alignment at Hamming 0, and leave-one-family-out recall is 117/334. A set defined through that filter can only contain tails the model already knows.</div>
+</div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card1" data-phase="Scan">
+<div class="topbar" style="background:#2563eb"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#e8effd;color:#2563eb">02</span>
+<span class="cphase" style="background:#e8effd;color:#2563eb">Scan</span></div>
+<div class="ctitle">Ask the question array-first instead</div>
+<div class="cwhat">Invert the pipeline. Rather than requiring a CM tail hit and then asking whether it lands in a satellite, scan <b>every one of the 239 satellite elements directly</b> for a period-5 array, and check for a tail afterwards as a separate, optional observation.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>reports/satellite_scale/results/satellites_final.fna (239 elements, 2.8 Mb)</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>expand_arrays.json — best array per element</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">scratchpad/expand_scan.py</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">reports/targets/src/arrays.py find_arrays()</span><span class="tool">python3</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">min_units = 4</span><span class="tool">both strands</span><span class="tool">bridge = True (one degenerate unit tolerated)</span></div>
+<div class="nums"><span class="pill">elements scanned <b>239</b></span><span class="pill">longest array anywhere <b>14 units</b></span></div>
+<div class="sig" style="background:#e8effd"><span class="lab" style="color:#2563eb">Why it matters</span>This is the only way to separate &#x27;the satellite has no vrRNA&#x27; from &#x27;the tail model could not see this vrRNA&#x27;. Those two are indistinguishable in the original 40.</div>
+</div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card2" data-phase="Scan">
+<div class="topbar" style="background:#2563eb"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#e8effd;color:#2563eb">03</span>
+<span class="cphase" style="background:#e8effd;color:#2563eb">Scan</span></div>
+<div class="ctitle">Fix the null before trusting any of it</div>
+<div class="cwhat">A period-5 array has to be scored against sequence of the same composition. My first null was a naive random walk on the dinucleotide graph — it got stuck and completed only <b>7–11 times out of 40</b>, and a walk that happens to succeed is not a uniform sample of Eulerian paths. Replaced with proper Altschul–Erikson: reserve a last-edge per vertex forming a tree to the terminal vertex, then permute the rest. That always completes and samples uniformly.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>each element&#x27;s own sequence</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>200 valid dinucleotide shuffles per element</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">scratchpad/expand_scan.py dishuffle()</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">Altschul–Erikson (1985)</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">N_SHUF = 200</span><span class="tool">dinucleotide frequencies preserved exactly</span></div>
+<div class="nums"><span class="pill">shuffles per element <b>200</b></span><span class="pill">naive success rate before fix <b>7-11 / 40</b></span></div>
+<div class="sig" style="background:#e8effd"><span class="lab" style="color:#2563eb">Why it matters</span>Without this the p-values floor out around 0.08 and nothing can be called significant. The broken null was silently capping every test in the sweep.</div>
+<div class="cav"><span class="lab">Caveat</span>Found by noticing the p&lt;0.05 column was all zeros when it obviously should not have been. Worth remembering that a null that fails quietly looks exactly like a negative result.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card3" data-phase="Filter audit">
+<div class="topbar" style="background:#bc2a6e"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#fbe9f1;color:#bc2a6e">04</span>
+<span class="cphase" style="background:#fbe9f1;color:#bc2a6e">Filter audit</span></div>
+<div class="ctitle">Sweep the unit threshold against the null</div>
+<div class="cwhat">For every element, compare its longest real array against its own 200 shuffles. Then sweep the minimum-units cut from 4 to 17 and watch where real separates from chance.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>expand_arrays.json</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>the unit-threshold table</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">scratchpad/expand_scan.py</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">matched dinucleotide null</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">p &lt; 0.05 per element</span></div>
+<div class="nums"><span class="pill">significant at any length <b>62 / 239</b></span><span class="pill">array &gt; <b>9 units = 42</b></span><span class="pill">of those already known <b>40</b></span></div>
+<div class="sig" style="background:#fbe9f1"><span class="lab" style="color:#bc2a6e">Why it matters</span>This puts a number on the ceiling. Only 42 of 239 satellites carry an array that beats its own shuffle at &gt;=9 units — and 40 of those were already in hand.</div>
+<div class="cav"><span class="lab">Caveat</span>Below 9 units real sits at or under its own shuffle, which is the same signature the IMG/VR census shows at &gt;=4 units. The floor is real, not conservatism.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card4" data-phase="Filter audit">
+<div class="topbar" style="background:#bc2a6e"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#fbe9f1;color:#bc2a6e">05</span>
+<span class="cphase" style="background:#fbe9f1;color:#bc2a6e">Filter audit</span></div>
+<div class="ctitle">Test the tail cut — the one that was too strong</div>
+<div class="cwhat">The pipeline requires the 40 nt 3&#x27; of the array to match a known tail family. Relax the Hamming cut one step at a time and see what appears.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>the 6 tail 32-mers the CM actually recognises</li><li>40 nt 3&#x27; of each array terminus</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>tail Hamming per element</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">scratchpad/expand_scan.py tail_check()</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">architecture-first 40 nt window</span><span class="tool">Hamming distance</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">current cut: Hamming &lt;= 7</span><span class="tool">tested: &lt;= 8, and unrestricted</span></div>
+<div class="nums"><span class="pill">at h&lt; <b>7 = 40 elements</b></span><span class="pill">at h&lt; <b>8 = 42 elements</b></span><span class="pill">gain <b>2 loci / 1 architecture</b></span></div>
+<div class="sig" style="background:#fbe9f1"><span class="lab" style="color:#bc2a6e">Why it matters</span>This is the single filter that was genuinely too tight. Two elements sit at Hamming 8 — one step outside the cut — and both carry a textbook array.</div>
+<div class="cav"><span class="lab">Caveat</span>Relaxing further does not help: the next group down sits at Hamming 18, which is no tail at all.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card5" data-phase="Filter audit">
+<div class="topbar" style="background:#bc2a6e"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#fbe9f1;color:#bc2a6e">06</span>
+<span class="cphase" style="background:#fbe9f1;color:#bc2a6e">Filter audit</span></div>
+<div class="ctitle">Test the att core — not the constraint</div>
+<div class="cwhat">70 of the 165 loci are &#x27;satellite-like&#x27; but had no element called. The att core is an <b>exact</b> 13 bp match in two same-strand copies 4–30 kb apart. If those 70 were cryptic satellites, relaxing the core to Hamming 1 should find them.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>the ±25 kb window of all 165 loci</li><li>core CAATGACCCTTGA</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>att_relax.json</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">scratchpad/att_relax.py</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">Hamming core search</span><span class="tool">4-30 kb pairing rule</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">Hamming 0, 1, 2</span><span class="tool">pair distance 4,000-30,000 bp</span><span class="tool">same strand</span></div>
+<div class="nums"><span class="pill">satellite-like with a pair at h <b>0 = 0 / 70</b></span><span class="pill">at h&lt; <b>1 = 1 / 70</b></span><span class="pill">prophage at any h <b>0 / 47</b></span></div>
+<div class="sig" style="background:#fbe9f1"><span class="lab" style="color:#bc2a6e">Why it matters</span>This kills an attractive hypothesis. The satellite-like loci are not satellites the finder missed — they genuinely have no att pair, and neither do any of the 47 prophage loci.</div>
+<div class="cav"><span class="lab">Caveat</span>Hamming 2 admits 191 raw core hits against 117 at Hamming 0, so the 7 elements it adds come with a false-positive rate nobody has measured.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card6" data-phase="Filter audit">
+<div class="topbar" style="background:#bc2a6e"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#fbe9f1;color:#bc2a6e">07</span>
+<span class="cphase" style="background:#fbe9f1;color:#bc2a6e">Filter audit</span></div>
+<div class="ctitle">Test the gap-0 rule — costs nothing</div>
+<div class="cwhat">The tail must sit flush against the array terminus, gap exactly 0. Allow a gap of up to 150 nt and recount.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>the 42 elements with an array &gt;= 9 units</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>gap sensitivity table</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">inline gap sweep</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">Hamming tail search over a widened window</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">gap = 0, 5, 10, 20, 40, 80, 150</span></div>
+<div class="nums"><span class="pill">h&lt; <b>7 at every gap = 40</b></span><span class="pill">h&lt; <b>8 at every gap = 42</b></span></div>
+<div class="sig" style="background:#fbe9f1"><span class="lab" style="color:#bc2a6e">Why it matters</span>Rules out the most obvious remaining suspect. Nothing is hiding behind the flush requirement inside these satellites.</div>
+<div class="cav"><span class="lab">Caveat</span>This tests only within the 239 satellites. IMG/VR shows 23 of 274 hits at gaps of 15-45 nt, so the rule may still cost something outside this corpus.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card7" data-phase="Verify">
+<div class="topbar" style="background:#059669"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#e4f5ee;color:#059669">08</span>
+<span class="cphase" style="background:#e4f5ee;color:#059669">Verify</span></div>
+<div class="ctitle">Confirm the new candidates are genuinely vipr-less</div>
+<div class="cwhat">The two new elements only count if they satisfy the same criterion as the original 40. Fetch ±25 kb, take NCBI&#x27;s own CDS translations, and run the same vipr and vap searches.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>NZ_CP026098.1 and NZ_CP032513.1, ±25 kb</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>vipr/vap verdict for VAR017, VAR018</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">src/reports/scan_vipr_vap_all165.py (same method)</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">pyhmmer hmmsearch</span><span class="tool">pyhmmer phmmer</span><span class="tool">vipr_5seed.hmm</span><span class="tool">vap_ref.faa</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">vipr E &lt; 1e-3</span><span class="tool">vap E &lt; 1e-30 (phiSUSP1-calibrated)</span></div>
+<div class="nums"><span class="pill">CDS searched <b>103</b></span><span class="pill">vipr hits <b>0</b></span><span class="pill">vap best E <b>3.9e-28 (weaker than the cut)</b></span></div>
+<div class="sig" style="background:#e4f5ee"><span class="lab" style="color:#059669">Why it matters</span>Both clear it. They join the orphan set on the same footing as the original 40.</div>
+<div class="cav"><span class="lab">Caveat</span>Two bounds. The vipr negative: vipr_5seed.hmm is 5 seeds at EFFN 1.64, detection 90% at 70% aa identity, 58% at 60%, 25% at 50% — 50% detection at ~58%. And the vap cut is a choice, not a separation: the phiSUSP1 control has a clean 31-order gap, but the 165 loci have hits spread through it — <b>128</b> vap-positive at E&lt;1e-14, <b>51</b> at 1e-25, <b>5</b> at 1e-30. 1e-30 is the only stable region (5 at both 1e-30 and 1e-35), which is why it was used.</div></div></div><div class="link"><svg viewBox="0 0 30 16" width="30" height="16"><path d="M1 8h22" fill="none" stroke="var(--wire)" stroke-width="1.6"/><path d="M20 3l6 5-6 5" fill="none" stroke="var(--wire)" stroke-width="1.6"/></svg></div><div class="card" id="card8" data-phase="Verify">
+<div class="topbar" style="background:#059669"></div><div class="inner">
+<div class="chd"><span class="cnum" style="background:#e4f5ee;color:#059669">09</span>
+<span class="cphase" style="background:#e4f5ee;color:#059669">Verify</span></div>
+<div class="ctitle">Reject the group that does not survive</div>
+<div class="cwhat">A second group of <b>20</b> elements passed the relaxed statistical test at 8 units. Inspected directly, the array is <b>3/11 strict YNNGG</b> where a real one is 12/14, the tail is Hamming 18 (i.e. absent), and all 20 assemblies carry one identical array sequence.</div>
+<div class="io"><div class="row in"><div class="lab">Input</div><ul><li>the 20 candidate arrays</li></ul></div>
+<div class="arrowmid">▼</div><div class="row out"><div class="lab">Output</div><ul><li>rejection</li></ul></div></div>
+<div class="sect">Script</div><div class="tools"><span class="tool">inline inspection</span></div>
+<div class="sect">Tools</div><div class="tools"><span class="tool">per-unit YNNGG conformance</span><span class="tool">clonality check</span></div>
+<div class="sect">Parameters</div><div class="tools"><span class="tool">strict YNNGG = Y at pos1 AND GG at pos4-5</span></div>
+<div class="nums"><span class="pill">strict YNNGG <b>3/11</b></span><span class="pill">tail Hamming <b>18</b></span><span class="pill">distinct array sequences among 20 <b>1</b></span></div>
+<div class="sig" style="background:#e4f5ee"><span class="lab" style="color:#059669">Why it matters</span>Statistical significance against a shuffle is necessary but not sufficient. These pass p&lt;0.05 and are still not vrRNA arrays. Reporting them would have inflated 40 to 62 with nothing real added.</div>
+</div></div></div></div></section><section class="page" id="filters">
+<div class="psub">Every filter in the chain, tested against a matched null rather than argued about.</div>
+<div class="callout"><b>The result in one line.</b> Of the five filters, exactly one was too strong — the tail
+Hamming cut, by a single step. Relaxing it takes the set from <b>40 to 42 loci</b>,
+which is <b>33 → 34 distinct architectures</b>. Everything else was either
+correctly placed or not the binding constraint.</div>
+<div class="tw"><table><thead><tr><th>filter</th><th>verdict</th><th>how it was tested</th><th>what happened</th><th>gain</th></tr></thead>
+<tbody><tr><td>tail Hamming &lt;= 7 (CM &gt;= 30 bits)</td><td><span class="vtag" style="background:#bc2a6e;color:#fff">TOO STRONG</span></td><td>relax to h&lt;=8 over all 239 elements</td><td>gains VAR017 + VAR018 -- 12/12 pyrimidine@1, 12/12 G@5, 11/12 strict YNNGG, p=0.005. Blocked solely by tail Hamming 8 vs a cut of 7.</td><td class="num">+2</td></tr><tr><td>tail required at all</td><td><span class="vtag" style="background:#b45309;color:#fff">BINDING BUT CORRECT</span></td><td>array-first scan of all 239, tail checked separately</td><td>only 42/239 elements carry an array &gt;=9 units at p&lt;0.05; 40 were already known. Dropping the tail entirely does not open the field.</td><td class="num">0</td></tr><tr><td>array &gt;= 9 units</td><td><span class="vtag" style="background:#059669;color:#fff">CORRECTLY PLACED</span></td><td>unit sweep 4-17 vs matched Altschul-Erikson dinucleotide null, 200 shuffles/element</td><td>below 9 units real is at or under its own shuffle. The 20-element 8-unit group is 3/11 strict YNNGG with tail Hamming 18 -- not a vrRNA.</td><td class="num">0</td></tr><tr><td>att core exact (Hamming 0)</td><td><span class="vtag" style="background:#0891b2;color:#fff">NOT THE CONSTRAINT</span></td><td>Hamming 0/1/2 core search + 4-30 kb pairing over every +/-25 kb window</td><td>0/70 satellite-like loci have a valid att pair at h=0; 1/70 at h&lt;=1; 0/47 prophage at any h. The satellite-like loci are not cryptic satellites.</td><td class="num">0</td></tr><tr><td>tail flush at gap 0</td><td><span class="vtag" style="background:#0891b2;color:#fff">COSTS NOTHING</span></td><td>allow gaps 0,5,10,20,40,80,150 nt between array terminus and tail</td><td>identical counts at every gap. Nothing is hiding behind the flush requirement inside the satellites.</td><td class="num">0</td></tr></tbody></table></div>
+
+<h2>The ceiling, and why it is not a filter problem</h2>
+<div class="callout warn"><b>Only 42 of 239 satellites carry a real vrRNA array at all.</b>
+only 42 of the 239 satellites carry a statistically significant period-5 array; all 239 are Escherichia/Shigella, and the 113,104-genome GTDB arm (355.6 Gbp, 92.5% of all bp scanned) contributed none of them So the limit on this set is the <b>satellite corpus</b>, not the detector. A perfect
+array finder with no tail requirement would still return about 42.</div>
+<div class="tw"><table><thead><tr><th>min units</th><th>elements</th><th>significant p&lt;0.05</th><th>already known</th><th>new</th></tr></thead>
+<tbody><tr><td class="num">≥ 4</td><td class="num">239</td><td class="num">62</td><td class="num">40</td><td class="num">199</td></tr><tr><td class="num">≥ 5</td><td class="num">236</td><td class="num">62</td><td class="num">40</td><td class="num">196</td></tr><tr><td class="num">≥ 6</td><td class="num">145</td><td class="num">62</td><td class="num">40</td><td class="num">105</td></tr><tr><td class="num">≥ 7</td><td class="num">85</td><td class="num">62</td><td class="num">40</td><td class="num">45</td></tr><tr><td class="num">≥ 8</td><td class="num">83</td><td class="num">62</td><td class="num">40</td><td class="num">43</td></tr><tr><td class="num">≥ 9</td><td class="num">42</td><td class="num">42</td><td class="num">40</td><td class="num">2</td></tr><tr><td class="num">≥ 10</td><td class="num">42</td><td class="num">42</td><td class="num">40</td><td class="num">2</td></tr><tr><td class="num">≥ 11</td><td class="num">42</td><td class="num">42</td><td class="num">40</td><td class="num">2</td></tr><tr><td class="num">≥ 12</td><td class="num">40</td><td class="num">40</td><td class="num">38</td><td class="num">2</td></tr><tr><td class="num">≥ 13</td><td class="num">36</td><td class="num">36</td><td class="num">36</td><td class="num">0</td></tr><tr><td class="num">≥ 14</td><td class="num">28</td><td class="num">28</td><td class="num">28</td><td class="num">0</td></tr></tbody></table></div>
+
+<h2>The <i>att</i> relaxation that did not work</h2>
+<p>If the 70 “satellite-like” loci were satellites the exact <i>att</i> finder had missed, relaxing the 13 bp core
+to Hamming 1 would surface them. It does not.</p>
+<div class="tw"><table><thead><tr><th>context</th><th>n</th><th>att pair at h=0</th><th>h≤1</th><th>h≤2</th><th>gained by h≤1</th></tr></thead>
+<tbody><tr><td>satellite called</td><td class="num">40</td><td class="num">33</td><td class="num">39</td><td class="num">39</td><td class="num">+6</td></tr><tr><td>satellite like</td><td class="num">70</td><td class="num">0</td><td class="num">1</td><td class="num">7</td><td class="num">+1</td></tr><tr><td>prophage</td><td class="num">47</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr><tr><td>unclassified</td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr></tbody></table></div>
+<p><b>0 of 70</b> satellite-like loci have a valid <i>att</i> pair at Hamming 0, and <b>0 of 47</b> prophage loci have
+one at any Hamming tested. They are not cryptic satellites — they are something else.</p>
+
+<h2>What was gained</h2>
+<div class="tw"><table><thead><tr><th>element</th><th>organism</th><th>location</th><th>units</th><th>p</th><th>tail H</th><th>guide</th></tr></thead>
+<tbody><tr><td class="mono">VAR017</td><td><i>Shigella flexneri</i></td><td class="mono">NZ_CP026098.1:2884783-2891903</td><td class="num">12</td><td class="num">0.005</td><td class="num">8</td><td class="mono" style="font-size:11px">AT,CT,GG,AG,AT,TT,AA,GG,AC,TA,CT,AT</td></tr><tr><td class="mono">VAR018</td><td><i>Shigella flexneri</i></td><td class="mono">NZ_CP032513.1:1826474-1835017</td><td class="num">12</td><td class="num">0.005</td><td class="num">8</td><td class="mono" style="font-size:11px">AT,CT,GG,AG,AT,TT,AA,GG,AC,TA,CT,AT</td></tr></tbody></table></div>
+<p>Both are <i>Shigella flexneri</i>, both carry the <b>identical</b> array sequence and guide, and both sit at
+tail Hamming 8. So this is <b>+2 loci but +1 independent architecture</b> — the honest way to count it.</p>
+
+<h2>What was rejected, and why it matters</h2>
+<div class="callout warn"><b>20 elements passed p&lt;0.05 and are still not vrRNAs.</b>
+3/11 strict YNNGG (a real array is 12/14), no tail, one array sequence across 20 assemblies -- clonal, and the 8-unit band is where real meets its own shuffle Had I stopped at the statistics, the headline would have read
+“40 → 62” and been wrong by 20.</div>
+</section>
+<footer>Built 2026-08-05 from &lt;code&gt;scratchpad/expand_scan.py&lt;/code&gt;, &lt;code&gt;att_relax.py&lt;/code&gt; and &lt;code&gt;expansion_findings.json&lt;/code&gt;. Companion to &lt;a href=&#x27;VIPR_SATELLITE_PIPELINE.html&#x27;&gt;how the 40 were found&lt;/a&gt; and &lt;a href=&#x27;VIPR_AUDIT.html&#x27;&gt;the adversarial audit&lt;/a&gt;. Null model: Altschul–Erikson dinucleotide shuffle, 200 per element.</footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  var saved=null; try{saved=localStorage.getItem('viprTheme')}catch(e){}
+  if(saved) root.setAttribute('data-theme',saved);
+  var b=document.getElementById('themebtn');
+  if(b) b.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur){ cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light'; }
+    var next = cur==='dark' ? 'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('viprTheme',next)}catch(e){}
+  });
+})();
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(o){o.classList.toggle('on',o===t)});
+    document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('on',p.id===t.dataset.p)});
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+function goStep(n){
+  var tb=document.querySelector('.tab[data-p="steps"]'); if(tb) tb.click();
+  setTimeout(function(){
+    var c=document.getElementById('card'+n);
+    if(c) c.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
+    if(c){c.style.outline='2px solid var(--teal)';setTimeout(function(){c.style.outline=''},1400);}
+  },90);
+}
+var trk=document.getElementById('track');
+if(trk){
+  var L=document.getElementById('prev'), R=document.getElementById('next');
+  function step(d){trk.scrollBy({left:d*402,behavior:'smooth'})}
+  if(L) L.onclick=function(){step(-1)}; if(R) R.onclick=function(){step(1)};
+  trk.addEventListener('wheel',function(e){if(e.shiftKey){e.preventDefault();trk.scrollLeft+=e.deltaY;}},{passive:false});
+  document.addEventListener('keydown',function(e){
+    if(document.querySelector('.page.on') && document.querySelector('.page.on').id==='steps'){
+      if(e.key==='ArrowRight'){step(1)} if(e.key==='ArrowLeft'){step(-1)}
+    }});
+}
+document.querySelectorAll('.fbtn').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.dataset.group, v=b.dataset.val;
+    document.querySelectorAll('.fbtn[data-group="'+g+'"]').forEach(function(o){
+      o.classList.toggle('on',o===b);
+      if(o===b){o.style.background=o.dataset.c||'var(--ink)';o.style.borderColor=o.dataset.c||'var(--ink)';}
+      else{o.style.background='';o.style.borderColor='';o.style.color='';}
+    });
+    document.querySelectorAll('[data-'+g+']').forEach(function(el){
+      el.style.display=(v==='all'||el.dataset[g]===v)?'':'none';
+    });
+  });
+});
+</script>
