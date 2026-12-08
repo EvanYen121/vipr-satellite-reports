@@ -1,0 +1,18 @@
+/* The set navigation bar. One definition, linked by all five pages.
+   Do not copy these rules into a page: that is how the bar drifted before. */
+.sitenav{position:sticky;top:0;z-index:60;background:var(--paper);
+  border-bottom:1px solid var(--line2)}
+.sitenav-in{max-width:1520px;margin:0 auto;
+  padding:9px max(40px,env(safe-area-inset-left)) 9px max(40px,env(safe-area-inset-right));
+  display:flex;gap:2px 18px;align-items:center;flex-wrap:wrap}
+.sitenav a{font:640 13px/1.7 inherit;color:var(--muted);text-decoration:none;white-space:nowrap}
+.sitenav a:hover{color:var(--ink)}
+.sitenav a[aria-current=page]{color:var(--teal);font-weight:750}
+.sitenav .out{margin-left:auto;display:flex;gap:14px;letter-spacing:.04em;
+  font:11px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace}
+.sitenav .out a{font:inherit;color:var(--faint)}
+.sitenav .out a:hover{color:var(--teal)}
+.sitenav .out a::after{content:none}
+a[target="_blank"]::after{content:"\2197";font-size:.72em;color:var(--faint);
+  margin-left:2px;vertical-align:.4em}
+@media(max-width:820px){.sitenav .out{margin-left:0;width:100%;padding-top:4px}}
