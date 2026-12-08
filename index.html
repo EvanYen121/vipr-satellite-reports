@@ -1,41 +1,96 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>VIPR satellite hunt — reports</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>VIPR satellite vrRNAs</title>
+<link rel="stylesheet" href="assets/report.css">
 <style>
-  :root { color-scheme: light dark; }
-  body {
-    font: 16px/1.6 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
-    max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem;
-  }
-  h1 { font-size: 1.35rem; margin: 0 0 .35rem; }
-  p.sub { margin: 0 0 2rem; opacity: .7; font-size: .9rem; }
-  ul { list-style: none; padding: 0; margin: 0; }
-  li { margin: 0 0 1.1rem; }
-  a { font-weight: 600; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  span.d { display: block; font-weight: 400; opacity: .7; font-size: .88rem; }
+  .toc{list-style:none;padding:0;margin:10px 0 0;max-width:86ch}
+  .toc li{border-bottom:1px solid var(--line);padding:18px 0;margin:0;display:grid;
+    grid-template-columns:30px 1fr;gap:0 16px;align-items:baseline}
+  .toc .n{font:800 10px/1.6 var(--mono);color:var(--faint);letter-spacing:.1em}
+  .toc a{font:730 17px/1.3 inherit;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+  .toc a:hover{color:var(--teal)}
+  .toc .pt{display:block;font-size:13.5px;color:var(--faint);margin-top:4px}
+  .toc .d{display:block;font-size:14px;color:var(--muted);margin-top:6px;max-width:84ch}
+  .toc .meta{display:block;font:11px/1.4 var(--mono);color:var(--faint);margin-top:7px;
+    letter-spacing:.05em}
 </style>
 </head>
 <body>
-<h1>VIPR satellite hunt</h1>
-<p class="sub">Report viewers, published from the <code>gh-pages</code> branch.</p>
-<ul>
-  <li>
-    <a href="VIPR_SATELLITE_PIPELINE.html">How 384 Gbp became 40 vipr-less satellite vrRNAs</a>
-    <span class="d">The pipeline walkthrough, end to end.</span>
-  </li>
-  <li>
-    <a href="VIPR_EXPANSION.html">Can 40 become more?</a>
-    <span class="d">Expansion analysis.</span>
-  </li>
-  <li>
-    <a href="VIPR_AUDIT.html">The adversarial audit</a>
-    <span class="d">Where the pipeline was attacked and what held.</span>
-  </li>
+<nav class="sitenav" aria-label="Reports in this set"><div class="sitenav-in">
+  <a href="index.html" aria-current="page">Contents</a>
+  <a href="VIPR_SATELLITE_RECORD.html">The survey</a>
+  <a href="VIPR_SATELLITE_PIPELINE.html">Pipeline</a>
+  <a href="VIPR_EXPANSION.html">Expansion</a>
+  <a href="VIPR_AUDIT.html">Audit</a>
+  <span class="out"><a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/scripts" target="_blank" rel="noopener">scripts/</a><a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/data" target="_blank" rel="noopener">data/</a></span>
+</div></nav>
+<div class="sheet">
+
+<header class="masthead">
+  <div class="kicker">Doudna Lab · VIPR</div>
+  <h1>Satellite vrRNAs</h1>
+  <p class="standfirst">Four reports on a survey of vrRNA guide arrays in <i>Escherichia</i> and
+  <i>Shigella</i> phage satellites, run between July and September 2026 by Evan Yen, with the
+  scripts and result tables they cite.</p>
+</header>
+
+<main>
+<ul class="toc">
+  <li><span class="n">01</span><div>
+    <a href="VIPR_SATELLITE_RECORD.html">The survey</a>
+    <span class="pt">Satellite vrRNAs in <i>Escherichia</i> and <i>Shigella</i></span>
+    <span class="d">The results. Where satellites sit in <i>Escherichia</i> and
+    <i>Shigella</i>, which of them carry a guide array when there is no <i>vipr</i> gene nearby
+    to point at one, and what those guides match. Also the SUSP1 clade, the counter-targeting
+    scan that came back empty, and what was set up and never finished.</span>
+    <span class="meta">Start here · 9 sections</span>
+  </div></li>
+  <li><span class="n">02</span><div>
+    <a href="VIPR_SATELLITE_PIPELINE.html">Pipeline</a>
+    <span class="pt">How 384 Gbp became 40 <i>vipr</i>-less satellite vrRNAs</span>
+    <span class="d">The method behind the survey. Every step with its inputs, outputs and
+    parameters, a tab for the design decisions and what each one turned on, and a tab for the
+    four ideas the pipeline rests on.</span>
+    <span class="meta">37 steps · 4 tabs</span>
+  </div></li>
+  <li><span class="n">03</span><div>
+    <a href="VIPR_EXPANSION.html">Expansion</a>
+    <span class="pt">Can 40 become more?</span>
+    <span class="d">The 40 loci are the intersection of the vrRNA detector with the satellite
+    finder, so they inherit every filter of both. Each filter was relaxed against a matched null
+    to find which were too strong. One was, and the page argues that what limits the count after
+    that is not a filter problem.</span>
+    <span class="meta">3 tabs</span>
+  </div></li>
+  <li><span class="n">04</span><div>
+    <a href="VIPR_AUDIT.html">Audit</a>
+    <span class="pt">What actually holds</span>
+    <span class="d">Every load-bearing claim in the survey re-checked against the file that would
+    settle it, then attacked for exposure, circularity, sampling, and whether the negatives were
+    powered. Some claims came through intact and some did not. Worth reading before citing
+    anything from the other three. The verdicts are in Part 1 and the individual objections are
+    in the last tab.</span>
+    <span class="meta">102 claims checked · 9 tabs</span>
+  </div></li>
+  <li><span class="n">05</span><div>
+    <a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/scripts" target="_blank" rel="noopener">Scripts</a> and <a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/data" target="_blank" rel="noopener">tables</a>
+    <span class="d">The detector, the array caller, the frame reducer and its job script, and the
+    result tables the reports cite. Nothing here points at a laptop or a cluster account.</span>
+    <span class="meta">scripts/ 172 KB · data/ 608 KB</span>
+  </div></li>
 </ul>
+</main>
+
+<footer>
+  Work carried out 29 July to 20 September 2026. Pages written and assembled December 2026.
+</footer>
+
+</div>
+<script>
+</script>
 </body>
 </html>

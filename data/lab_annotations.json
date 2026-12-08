@@ -1,0 +1,3019 @@
+{
+ "NZ_CP053245_sat": [
+  {
+   "desc": "source Escherichia coli",
+   "type": "source",
+   "ivs": [
+    [
+     1,
+     21730,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "oppD CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9,
+     1022,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppD",
+    "locus_tag": "HHJ54_RS18865",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "murein tripeptide/oligopeptide ABC transporter ATP-binding protein OppD"
+   }
+  },
+  {
+   "desc": "oppD gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9,
+     1022,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppD",
+    "locus_tag": "HHJ54_RS18865"
+   }
+  },
+  {
+   "desc": "oppF CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     1019,
+     2023,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppF",
+    "locus_tag": "HHJ54_RS18870",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "murein tripeptide/oligopeptide ABC transporter ATP-binding protein OppF"
+   }
+  },
+  {
+   "desc": "oppF gene",
+   "type": "gene",
+   "ivs": [
+    [
+     1019,
+     2023,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppF",
+    "locus_tag": "HHJ54_RS18870"
+   }
+  },
+  {
+   "desc": "yciU CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     2076,
+     2405,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciU",
+    "locus_tag": "HHJ54_RS18875",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "HI1450 family dsDNA-mimic protein"
+   }
+  },
+  {
+   "desc": "yciU gene",
+   "type": "gene",
+   "ivs": [
+    [
+     2076,
+     2405,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciU",
+    "locus_tag": "HHJ54_RS18875"
+   }
+  },
+  {
+   "desc": "cls CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     2440,
+     3900,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "cls",
+    "locus_tag": "HHJ54_RS18880",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "cardiolipin synthase"
+   }
+  },
+  {
+   "desc": "cls gene",
+   "type": "gene",
+   "ivs": [
+    [
+     2440,
+     3900,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "cls",
+    "locus_tag": "HHJ54_RS18880"
+   }
+  },
+  {
+   "desc": "yciY CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     4043,
+     4216,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "yciY",
+    "locus_tag": "HHJ54_RS18885",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciY family protein"
+   }
+  },
+  {
+   "desc": "yciY gene",
+   "type": "gene",
+   "ivs": [
+    [
+     4043,
+     4216,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "yciY",
+    "locus_tag": "HHJ54_RS18885"
+   }
+  },
+  {
+   "desc": "kch CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     4271,
+     5524,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "kch",
+    "locus_tag": "HHJ54_RS18890",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "voltage-gated potassium channel protein"
+   }
+  },
+  {
+   "desc": "kch gene",
+   "type": "gene",
+   "ivs": [
+    [
+     4271,
+     5524,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "kch",
+    "locus_tag": "HHJ54_RS18890"
+   }
+  },
+  {
+   "desc": "yciI CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     5825,
+     6121,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciI",
+    "locus_tag": "HHJ54_RS18895",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciI family protein"
+   }
+  },
+  {
+   "desc": "yciI gene",
+   "type": "gene",
+   "ivs": [
+    [
+     5825,
+     6121,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciI",
+    "locus_tag": "HHJ54_RS18895"
+   }
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     6343,
+     6355,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     6473,
+     7138,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18900",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     6473,
+     7138,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18900"
+   }
+  },
+  {
+   "desc": "recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     7677,
+     8228,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18905",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "recombinase family protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     7677,
+     8228,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18905"
+   }
+  },
+  {
+   "desc": "",
+   "type": "vipr tail",
+   "ivs": [
+    [
+     8461,
+     8500,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8499,
+     8503,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "vrRNA",
+   "type": "viprRNA",
+   "ivs": [
+    [
+     8501,
+     8567,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8504,
+     8508,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8509,
+     8513,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8514,
+     8518,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8519,
+     8523,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8524,
+     8528,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8529,
+     8533,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8534,
+     8538,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8544,
+     8548,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8549,
+     8553,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8554,
+     8558,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "YnnGG",
+   "type": "polylinker",
+   "ivs": [
+    [
+     8564,
+     8568,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9618,
+     9803,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23905",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9618,
+     9803,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23905"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     10101,
+     10655,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18910",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     10101,
+     10655,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18910"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     10657,
+     10938,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18915",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     10657,
+     10938,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18915"
+   }
+  },
+  {
+   "desc": "MN994499_viprRNA_2_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     10906,
+     10949,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     10938,
+     11153,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18920",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     10938,
+     11153,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18920"
+   }
+  },
+  {
+   "desc": "HNH endonuclease CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     11309,
+     11437,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23580",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "HNH endonuclease"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     11309,
+     11437,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23580"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     11593,
+     11916,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18930",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     11593,
+     11916,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18930"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     12469,
+     13173,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18935",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     12469,
+     13173,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18935"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     13197,
+     13409,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23585",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     13197,
+     13409,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS23585"
+   }
+  },
+  {
+   "desc": "tape measure protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     13494,
+     15533,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18940",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "tape measure protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     13494,
+     15533,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18940"
+   }
+  },
+  {
+   "desc": "phage baseplate protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     15692,
+     16462,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18945",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "phage baseplate protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     15692,
+     16462,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18945"
+   }
+  },
+  {
+   "desc": "recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     16495,
+     18015,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18950",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "recombinase family protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     16495,
+     18015,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18950"
+   }
+  },
+  {
+   "desc": "MN850647_viprRNA_2_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     16904,
+     16935,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "NC_028808_viprRNA_3_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     17764,
+     17796,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     18104,
+     18116,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "tonB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     18106,
+     18825,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "tonB",
+    "locus_tag": "HHJ54_RS18955",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "TonB system transport protein TonB"
+   }
+  },
+  {
+   "desc": "tonB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     18106,
+     18825,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "tonB",
+    "locus_tag": "HHJ54_RS18955"
+   }
+  },
+  {
+   "desc": "tonB terminator",
+   "type": "terminator",
+   "ivs": [
+    [
+     18832,
+     18863,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "yciA CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     18865,
+     19263,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciA",
+    "locus_tag": "HHJ54_RS18960",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "acyl-CoA thioester hydrolase YciA"
+   }
+  },
+  {
+   "desc": "yciA gene",
+   "type": "gene",
+   "ivs": [
+    [
+     18865,
+     19263,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciA",
+    "locus_tag": "HHJ54_RS18960"
+   }
+  },
+  {
+   "desc": "yciB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     19368,
+     19907,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciB",
+    "locus_tag": "HHJ54_RS18965",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "septation protein A"
+   }
+  },
+  {
+   "desc": "yciB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     19368,
+     19907,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciB",
+    "locus_tag": "HHJ54_RS18965"
+   }
+  },
+  {
+   "desc": "yciC CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     19937,
+     20680,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciC",
+    "locus_tag": "HHJ54_RS18970",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciC family protein"
+   }
+  },
+  {
+   "desc": "yciC gene",
+   "type": "gene",
+   "ivs": [
+    [
+     19937,
+     20680,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciC",
+    "locus_tag": "HHJ54_RS18970"
+   }
+  },
+  {
+   "desc": "YkgJ family cysteine cluster protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     20708,
+     20797,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18975",
+    "note": "incomplete; partial in the middle of a contig; missing N-terminus; Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YkgJ family cysteine cluster protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     20708,
+     20797,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "HHJ54_RS18975"
+   }
+  },
+  {
+   "desc": "ompW CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     21036,
+     21674,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "ompW",
+    "locus_tag": "HHJ54_RS18980",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "outer membrane protein OmpW"
+   }
+  },
+  {
+   "desc": "ompW gene",
+   "type": "gene",
+   "ivs": [
+    [
+     21036,
+     21674,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "ompW",
+    "locus_tag": "HHJ54_RS18980"
+   }
+  }
+ ],
+ "NZ_CP012379_sat": [
+  {
+   "desc": "source Escherichia coli",
+   "type": "source",
+   "ivs": [
+    [
+     1,
+     21677,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "oppF CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     1,
+     376,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppF",
+    "locus_tag": "AKO63_RS06680",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "murein tripeptide/oligopeptide ABC transporter ATP-binding protein OppF"
+   }
+  },
+  {
+   "desc": "oppF gene",
+   "type": "gene",
+   "ivs": [
+    [
+     1,
+     376,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "oppF",
+    "locus_tag": "AKO63_RS06680"
+   }
+  },
+  {
+   "desc": "yciU CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     429,
+     758,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciU",
+    "locus_tag": "AKO63_RS06685",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "HI1450 family dsDNA-mimic protein"
+   }
+  },
+  {
+   "desc": "yciU gene",
+   "type": "gene",
+   "ivs": [
+    [
+     429,
+     758,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciU",
+    "locus_tag": "AKO63_RS06685"
+   }
+  },
+  {
+   "desc": "cls CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     793,
+     2253,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "cls",
+    "locus_tag": "AKO63_RS06690",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "cardiolipin synthase"
+   }
+  },
+  {
+   "desc": "cls gene",
+   "type": "gene",
+   "ivs": [
+    [
+     793,
+     2253,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "cls",
+    "locus_tag": "AKO63_RS06690"
+   }
+  },
+  {
+   "desc": "yciY CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     2396,
+     2569,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "yciY",
+    "locus_tag": "AKO63_RS24805",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciY family protein"
+   }
+  },
+  {
+   "desc": "yciY gene",
+   "type": "gene",
+   "ivs": [
+    [
+     2396,
+     2569,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "yciY",
+    "locus_tag": "AKO63_RS24805"
+   }
+  },
+  {
+   "desc": "kch CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     2624,
+     3877,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "kch",
+    "locus_tag": "AKO63_RS06700",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "voltage-gated potassium channel protein"
+   }
+  },
+  {
+   "desc": "kch gene",
+   "type": "gene",
+   "ivs": [
+    [
+     2624,
+     3877,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "kch",
+    "locus_tag": "AKO63_RS06700"
+   }
+  },
+  {
+   "desc": "yciI CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     4177,
+     4473,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciI",
+    "locus_tag": "AKO63_RS06705",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciI family protein"
+   }
+  },
+  {
+   "desc": "yciI gene",
+   "type": "gene",
+   "ivs": [
+    [
+     4177,
+     4473,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciI",
+    "locus_tag": "AKO63_RS06705"
+   }
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     4695,
+     4707,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     4825,
+     5490,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06710",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     4825,
+     5490,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06710"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     5786,
+     6490,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06715",
+    "note": "Derived by automated computational analysis using gene prediction method: GeneMarkS-2+.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     5786,
+     6490,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06715"
+   }
+  },
+  {
+   "desc": "recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     6491,
+     7036,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06720",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "recombinase family protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     6491,
+     7036,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06720"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     8604,
+     9161,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06730",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     8604,
+     9161,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06730"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9165,
+     9443,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06735",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9165,
+     9443,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06735"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9443,
+     9829,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06740",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9443,
+     9829,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06740"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9967,
+     10290,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06745",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9967,
+     10290,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06745"
+   }
+  },
+  {
+   "desc": "NC_028808_viprRNA_4_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     10644,
+     10672,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     10834,
+     11556,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06750",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     10834,
+     11556,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06750"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     11576,
+     11797,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06755",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     11576,
+     11797,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06755"
+   }
+  },
+  {
+   "desc": "tape measure protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     11870,
+     13951,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06760",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "tape measure protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     11870,
+     13951,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06760"
+   }
+  },
+  {
+   "desc": "NC_028808_viprRNA_1_ungapped3",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     12097,
+     12135,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "phage baseplate protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     14044,
+     14817,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06765",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "phage baseplate protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     14044,
+     14817,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06765"
+   }
+  },
+  {
+   "desc": "recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     14849,
+     16369,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06770",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "recombinase family protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     14849,
+     16369,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06770"
+   }
+  },
+  {
+   "desc": "MN850647_viprRNA_2_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     15258,
+     15289,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "BK050113_viprRNA_4_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     16119,
+     16150,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Annotate from Database' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     16458,
+     16470,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "tonB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     16460,
+     17176,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "tonB",
+    "locus_tag": "AKO63_RS06775",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "TonB system transport protein TonB"
+   }
+  },
+  {
+   "desc": "tonB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     16460,
+     17176,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "tonB",
+    "locus_tag": "AKO63_RS06775"
+   }
+  },
+  {
+   "desc": "yciA CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     17216,
+     17614,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciA",
+    "locus_tag": "AKO63_RS06780",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "acyl-CoA thioester hydrolase YciA"
+   }
+  },
+  {
+   "desc": "yciA gene",
+   "type": "gene",
+   "ivs": [
+    [
+     17216,
+     17614,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciA",
+    "locus_tag": "AKO63_RS06780"
+   }
+  },
+  {
+   "desc": "yciB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     17720,
+     18259,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciB",
+    "locus_tag": "AKO63_RS06785",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "septation protein A"
+   }
+  },
+  {
+   "desc": "yciB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     17720,
+     18259,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciB",
+    "locus_tag": "AKO63_RS06785"
+   }
+  },
+  {
+   "desc": "yciC CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     18289,
+     19032,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciC",
+    "locus_tag": "AKO63_RS06790",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YciC family protein"
+   }
+  },
+  {
+   "desc": "yciC gene",
+   "type": "gene",
+   "ivs": [
+    [
+     18289,
+     19032,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "yciC",
+    "locus_tag": "AKO63_RS06790"
+   }
+  },
+  {
+   "desc": "YkgJ family cysteine cluster protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     19060,
+     19149,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06795",
+    "note": "incomplete; partial in the middle of a contig; missing N-terminus; Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "YkgJ family cysteine cluster protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     19060,
+     19149,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06795"
+   }
+  },
+  {
+   "desc": "ompW CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     19388,
+     20041,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "ompW",
+    "locus_tag": "AKO63_RS06800",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "outer membrane protein OmpW"
+   }
+  },
+  {
+   "desc": "ompW gene",
+   "type": "gene",
+   "ivs": [
+    [
+     19388,
+     20041,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "gene": "ompW",
+    "locus_tag": "AKO63_RS06800"
+   }
+  },
+  {
+   "desc": "trpA CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     20092,
+     20898,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "trpA",
+    "locus_tag": "AKO63_RS06805",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "tryptophan synthase subunit alpha"
+   }
+  },
+  {
+   "desc": "trpA gene",
+   "type": "gene",
+   "ivs": [
+    [
+     20092,
+     20898,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "trpA",
+    "locus_tag": "AKO63_RS06805"
+   }
+  },
+  {
+   "desc": "trpB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     20898,
+     21677,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "trpB",
+    "locus_tag": "AKO63_RS06810",
+    "note": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+    "product": "tryptophan synthase subunit beta"
+   }
+  },
+  {
+   "desc": "trpB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     20898,
+     21677,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "gene": "trpB",
+    "locus_tag": "AKO63_RS06810"
+   }
+  }
+ ],
+ "integrated_satellite": [
+  {
+   "desc": "source",
+   "type": "source",
+   "ivs": [
+    [
+     1,
+     26205,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "aer CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     1,
+     937,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "aerotaxis sensor receptor Aer",
+    "locus_tag": "AILPDA_00670",
+    "gene": "aer"
+   }
+  },
+  {
+   "desc": "aer gene",
+   "type": "gene",
+   "ivs": [
+    [
+     1,
+     937,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00670",
+    "gene": "aer"
+   }
+  },
+  {
+   "desc": "nfeR CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     1091,
+     1714,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "DNA-binding transcriptional regulator NfeR",
+    "locus_tag": "AILPDA_00671",
+    "gene": "nfeR"
+   }
+  },
+  {
+   "desc": "nfeR gene",
+   "type": "gene",
+   "ivs": [
+    [
+     1091,
+     1714,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00671",
+    "gene": "nfeR"
+   }
+  },
+  {
+   "desc": "nfeF CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     2002,
+     2766,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "NADPH-dependent ferric chelate reductase",
+    "locus_tag": "AILPDA_00672",
+    "gene": "nfeF"
+   }
+  },
+  {
+   "desc": "nfeF gene",
+   "type": "gene",
+   "ivs": [
+    [
+     2002,
+     2766,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00672",
+    "gene": "nfeF"
+   }
+  },
+  {
+   "desc": "origin of transfer oriT",
+   "type": "oriT",
+   "ivs": [
+    [
+     3076,
+     3439,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "origin of transfer"
+   }
+  },
+  {
+   "desc": "aph(3')-Ia CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     3589,
+     4404,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "aminoglycoside O-phosphotransferase APH(3')-Ia",
+    "locus_tag": "AILPDA_00673",
+    "gene": "aph(3')-Ia"
+   }
+  },
+  {
+   "desc": "aph(3')-Ia gene",
+   "type": "gene",
+   "ivs": [
+    [
+     3589,
+     4404,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00673",
+    "gene": "aph(3')-Ia"
+   }
+  },
+  {
+   "desc": "Integrase CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     4578,
+     5588,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "Integrase",
+    "locus_tag": "AILPDA_00674"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     4578,
+     5588,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00674"
+   }
+  },
+  {
+   "desc": "Repressor protein cI CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     5727,
+     6440,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "Repressor protein cI",
+    "locus_tag": "AILPDA_00675"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     5727,
+     6440,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00675"
+   }
+  },
+  {
+   "desc": "NZ_CP012379_SUSP1_satellite",
+   "type": "prophage",
+   "ivs": [
+    [
+     6724,
+     20557,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "keep",
+   "type": "cloning",
+   "ivs": [
+    [
+     6724,
+     7985,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "yciA",
+   "type": "CDS",
+   "ivs": [
+    [
+     6829,
+     7224,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "yciA gene",
+   "type": "gene",
+   "ivs": [
+    [
+     6829,
+     7227,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00676",
+    "gene": "yciA"
+   }
+  },
+  {
+   "desc": "tonB terminator (fragment)",
+   "type": "terminator",
+   "ivs": [
+    [
+     7231,
+     7260,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "tonB CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     7267,
+     8019,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "TonB system transport protein TonB",
+    "locus_tag": "AILPDA_00677",
+    "gene": "tonB"
+   }
+  },
+  {
+   "desc": "tonB gene",
+   "type": "gene",
+   "ivs": [
+    [
+     7267,
+     8019,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00677",
+    "gene": "tonB"
+   }
+  },
+  {
+   "desc": "oSCL2385",
+   "type": "primer_bind",
+   "ivs": [
+    [
+     7922,
+     7944,
+     "leftToRight"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     7973,
+     7985,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "integration repeat?",
+   "type": "rep",
+   "ivs": [
+    [
+     7973,
+     7985,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     8074,
+     9594,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06770",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity",
+    "product": "recombinase family protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     8074,
+     9594,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06770",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "BK050113_viprRNA_4_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     8293,
+     8324,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "MN850647_viprRNA_2_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     9154,
+     9185,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "phage baseplate protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     9626,
+     10399,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06765",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity",
+    "product": "phage baseplate protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     9626,
+     10399,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06765",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "Phage tail tape measure protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     10492,
+     12573,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "Phage tail tape measure protein",
+    "locus_tag": "AILPDA_00680"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     10492,
+     12573,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06760",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "NC_028808_viprRNA_1_ungapped3",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     12308,
+     12346,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     12646,
+     12867,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "hypothetical protein",
+    "locus_tag": "AILPDA_00681"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     12646,
+     12867,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06755",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "Transposase CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     12887,
+     13609,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "Transposase",
+    "locus_tag": "AILPDA_00682"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     12887,
+     13609,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06750",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "NC_028808_viprRNA_4_ungapped1",
+   "type": "viprRNA_hit",
+   "ivs": [
+    [
+     13771,
+     13799,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     14153,
+     14476,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "hypothetical protein",
+    "locus_tag": "AILPDA_00683"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     14153,
+     14476,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06745",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "Helix-turn-helix domain-containing proteinCDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     14614,
+     15000,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "Helix-turn-helix domain-containing protein",
+    "locus_tag": "AILPDA_00684"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     14614,
+     15000,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00684"
+   }
+  },
+  {
+   "desc": "XRE family transcriptional regulator CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     15000,
+     15278,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "XRE family transcriptional regulator",
+    "locus_tag": "AILPDA_00685"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     15000,
+     15278,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00685"
+   }
+  },
+  {
+   "desc": "Integrase CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     15282,
+     15839,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "Integrase",
+    "locus_tag": "AILPDA_00686"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     15282,
+     15839,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06730",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "T&gt;C (synthesis error?)",
+   "type": "mutation",
+   "ivs": [
+    [
+     15417,
+     15417,
+     "none"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "Inner membrane protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     16039,
+     16221,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "Inner membrane protein",
+    "locus_tag": "AILPDA_00687"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     16039,
+     16221,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00687"
+   }
+  },
+  {
+   "desc": "Recombinase family protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     17407,
+     17952,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "Recombinase family protein",
+    "locus_tag": "AILPDA_00688"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     17407,
+     17952,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06720",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     17953,
+     18657,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06715",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity",
+    "product": "hypothetical protein"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     17953,
+     18657,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06715",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     18953,
+     19618,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "hypothetical protein",
+    "locus_tag": "AILPDA_00690"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     18953,
+     19618,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AKO63_RS06710",
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "duplications",
+   "type": "fe",
+   "ivs": [
+    [
+     19736,
+     19748,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "integration repeat?",
+   "type": "rep",
+   "ivs": [
+    [
+     19736,
+     19748,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "keep",
+   "type": "cloning",
+   "ivs": [
+    [
+     19749,
+     20557,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "note": "Derived using Geneious Prime 2026.0.2 'Transfer Annotations' based on nucleotide similarity"
+   }
+  },
+  {
+   "desc": "oSCL2384",
+   "type": "primer_bind",
+   "ivs": [
+    [
+     19777,
+     19800,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {}
+  },
+  {
+   "desc": "yciI CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     19874,
+     20266,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "YciI family protein",
+    "locus_tag": "AILPDA_00691",
+    "gene": "yciI"
+   }
+  },
+  {
+   "desc": "yciI gene",
+   "type": "gene",
+   "ivs": [
+    [
+     19874,
+     20266,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00691",
+    "gene": "yciI"
+   }
+  },
+  {
+   "desc": "hypothetical protein CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     21340,
+     21546,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "hypothetical protein",
+    "locus_tag": "AILPDA_00692"
+   }
+  },
+  {
+   "desc": "gene",
+   "type": "gene",
+   "ivs": [
+    [
+     21340,
+     21546,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00692"
+   }
+  },
+  {
+   "desc": "trnI tRNA",
+   "type": "tRNA",
+   "ivs": [
+    [
+     21829,
+     21904,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "note": "tRNA-Ile2 (cat)",
+    "product": "tRNA-Ile2(cat)",
+    "locus_tag": "AILPDA_00693",
+    "gene": "trnI"
+   }
+  },
+  {
+   "desc": "trnI gene",
+   "type": "gene",
+   "ivs": [
+    [
+     21829,
+     21904,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00693",
+    "gene": "trnI"
+   }
+  },
+  {
+   "desc": "mug CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     22029,
+     22535,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "product": "G/U mismatch-specific DNA glycosylase",
+    "locus_tag": "AILPDA_00694",
+    "gene": "mug"
+   }
+  },
+  {
+   "desc": "mug gene",
+   "type": "gene",
+   "ivs": [
+    [
+     22029,
+     22535,
+     "leftToRight"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00694",
+    "gene": "mug"
+   }
+  },
+  {
+   "desc": "rpoD CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     22614,
+     24455,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "RNA polymerase sigma factor RpoD",
+    "locus_tag": "AILPDA_00695",
+    "gene": "rpoD"
+   }
+  },
+  {
+   "desc": "rpoD gene",
+   "type": "gene",
+   "ivs": [
+    [
+     22614,
+     24455,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00695",
+    "gene": "rpoD"
+   }
+  },
+  {
+   "desc": "dnaG CDS",
+   "type": "CDS",
+   "ivs": [
+    [
+     24650,
+     26205,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "product": "DNA primase",
+    "locus_tag": "AILPDA_00696",
+    "gene": "dnaG"
+   }
+  },
+  {
+   "desc": "dnaG gene",
+   "type": "gene",
+   "ivs": [
+    [
+     24650,
+     26205,
+     "rightToLeft"
+    ]
+   ],
+   "quals": {
+    "locus_tag": "AILPDA_00696",
+    "gene": "dnaG"
+   }
+  }
+ ]
+}

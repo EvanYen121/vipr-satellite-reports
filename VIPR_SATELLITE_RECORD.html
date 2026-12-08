@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Satellite vrRNAs in Escherichia and Shigella</title>
+<link rel="stylesheet" href="assets/report.css">
+</head>
+<body>
+<nav class="sitenav" aria-label="Reports in this set"><div class="sitenav-in">
+  <a href="index.html">Contents</a>
+  <a href="VIPR_SATELLITE_RECORD.html" aria-current="page">The survey</a>
+  <a href="VIPR_SATELLITE_PIPELINE.html">Pipeline</a>
+  <a href="VIPR_EXPANSION.html">Expansion</a>
+  <a href="VIPR_AUDIT.html">Audit</a>
+  <span class="out"><a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/scripts" target="_blank" rel="noopener">scripts/</a><a href="https://github.com/EvanYen121/vipr-satellite-reports/tree/main/data" target="_blank" rel="noopener">data/</a></span>
+</div></nav>
+<div class="sheet">
+
+<header class="masthead">
+  <div class="kicker">Doudna Lab · VIPR</div>
+  <h1>Satellite vrRNAs in <i>Escherichia</i> and <i>Shigella</i></h1>
+  <p class="standfirst">A survey of vrRNA guide arrays carried by phage satellites, and of what
+  those guides match. Thirteen computational experiments run between 29 July and 20 September
+  2026 by Evan Yen. Every script and result table this page cites is in the repository beside
+  it.</p>
+</header>
+
+<main>
+
+<section>
+  <h2><span class="num">01</span>What was run</h2>
+  <p class="lead">Three questions, in the order they were asked. Where do satellites sit in
+  <i>Escherichia</i> and <i>Shigella</i>. Which of them carry a vrRNA guide array when there is
+  no <i>vipr</i> gene nearby to point at one. And what those guides are pointing at.</p>
+  <p>The scan covered 384.34 Gbp across 118,689 genomes, of which 355.6 Gbp came from GTDB and
+  28.7 Gbp from <i>Escherichia</i> and <i>Shigella</i> assemblies. The walkthrough of how the
+  pipeline runs is on the <a href="VIPR_SATELLITE_PIPELINE.html">step-by-step page</a>. This page
+  is the results.</p>
+
+  <div class="readout">
+    <div><div class="v">384.34 Gbp</div><div class="k">scanned, 118,689 genomes</div></div>
+    <div><div class="v">239</div><div class="k">satellite elements found</div></div>
+    <div><div class="v">165</div><div class="k">vrRNA loci with no <i>vipr</i> anchor</div></div>
+    <div><div class="v">40</div><div class="k">of those inside a called satellite</div></div>
+    <div><div class="v">656 / 658</div><div class="k">guide hits in the wobble position</div></div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>The satellite census</h2>
+  <p>Satellites of this family integrate at the <i>yciI</i> and <i>tonB</i> junction using a
+  serine integrase, and the crossover leaves an exact 13 bp core, <code>CAATGACCCTTGA</code>.
+  Scanning both strands for that core and pairing hits 4 to 30 kb apart returns <b>239
+  elements</b>, 221 of them from an exact pair of cores and 18 from an anchored variant. All 239
+  are <i>Escherichia</i> (180) or <i>Shigella</i> (59).</p>
+  <p>Two properties hold across the whole set. GC deficit relative to the host chromosome is
+  negative in <b>239 of 239</b>, median &minus;0.1003 against a median host GC of 0.5068. And the
+  three-gene module of tape measure protein, Dit-like baseplate and recombinase appears in
+  <b>192 of the 221</b> exact-pair elements. Element length runs from 4,457 bp to 25,520 bp with
+  a median of 11,754 over the exact-pair set.</p>
+  <p>Carriage is low and very uneven. Across 5,585 <i>Escherichia</i> and <i>Shigella</i>
+  genomes, 239 carry an element, around 4.3 per cent. <i>Escherichia coli</i> sits near 3.2 per
+  cent and <i>Shigella flexneri</i> between 4.5 and 6.4 per cent. <i>Shigella sonnei</i> is the
+  outlier at <b>75.5 per cent</b>, reproduced at 75.9 per cent in an independent 903-genome
+  replicate.</p>
+  <div class="note">
+    <p>Not one <i>S. sonnei</i> carrier has a vrRNA. The species that almost always carries the
+    element almost never carries a guide array in it, so carriage and guide content are
+    independent properties of these satellites.</p>
+  </div>
+  <p>The junctions themselves are mostly empty. Of 5,198 junction records, 231 are occupied and
+  4,967 are not, so the site is available in roughly 95 per cent of genomes that have it.</p>
+  <p class="file">Inventory: <a href="data/satellites_final.tsv" target="_blank" rel="noopener">data/satellites_final.tsv</a>
+  <span class="size">40 KB, 239 rows, 20 columns</span>. Junction states:
+  <a href="data/attb_states.tsv" target="_blank" rel="noopener">data/attb_states.tsv</a> <span class="size">385 KB, 5,198
+  rows</span>.</p>
+</section>
+
+<section>
+  <h2><span class="num">03</span>Finding vrRNA arrays without a <i>vipr</i> anchor</h2>
+  <p>The usual way to find a guide array is to find the effector first and then look next to it.
+  That cannot work here, and the reason is measurable. The three <i>E. coli</i> genomes known to
+  carry a satellite vrRNA have <b>zero <i>vipr</i> hits across 13,236 ORFs</b>. Any method that
+  starts from <i>vipr</i> is blind to satellite-borne guides by construction.</p>
+  <p>So the detector starts from the array. It looks for two things together. A period-5 tandem
+  array of at least nine units, scanned on both strands because the reverse complement of the
+  unit is a different motif. And a conserved 32 bp structured tail abutting the array at its 3′
+  end on the array's own strand, flush at gap zero. Three tail families are known and all three
+  fold into a hairpin in the same register, conserving the fold and an AT-rich loop rather than
+  the stem sequence.</p>
+  <p>Neither half works alone. The published criterion of four or more period-5 units produces
+  563 loci per Mb of real <i>E. coli</i> and 580 per Mb in a dinucleotide shuffle of the same
+  sequence, so the array on its own carries no signal at all. The tail is what makes the call.</p>
+  <p>Over the <i>Escherichia</i> and <i>Shigella</i> set this returns <b>165 loci</b> across 158
+  assemblies, against the single carrier the lab knew about beforehand. Benchmarked on known
+  ground truth it recovers 7 of 7, with no false positives in 623.4 Mb of GC-stratified shuffled
+  sequence. <b>Forty of the 165 fall inside a called satellite.</b> A later pass that relaxed the
+  tail distance cut by one mismatch added two more <i>S. flexneri</i> elements, which is covered
+  on the <a href="VIPR_EXPANSION.html">expansion page</a>.</p>
+  <p>Checking the result against its own premise, none of the 165 has a <i>vipr</i> gene within
+  25 kb. That was tested across 8,362 NCBI CDS translations at every E-value threshold down to a
+  value where the search returns nothing but noise, and there is not one hit.</p>
+  <p class="file">Detector: <a href="scripts/satellite.py" target="_blank" rel="noopener">scripts/satellite.py</a>
+  <span class="size">26 KB</span>. Array caller:
+  <a href="scripts/vrrna_periodic.py" target="_blank" rel="noopener">scripts/vrrna_periodic.py</a> <span class="size">4
+  KB</span>. Array handling and the shuffle nulls:
+  <a href="scripts/vrrna.py" target="_blank" rel="noopener">scripts/vrrna.py</a> <span class="size">80 KB</span>. Tail model:
+  <a href="data/vipr_tail.sto" target="_blank" rel="noopener">data/vipr_tail.sto</a> <span class="size">14 KB, 179
+  sequences</span> and <a href="data/tail_instances.tsv" target="_blank" rel="noopener">data/tail_instances.tsv</a>
+  <span class="size">75 KB, 337 instances</span>.</p>
+</section>
+
+<section>
+  <h2><span class="num">04</span>Reading a guide onto its target</h2>
+  <p>A vrRNA guide does not read a contiguous stretch of its target. It specifies some positions
+  and skips others, which means a search needs to know which positions those are and in what
+  direction they are read. That convention was reverse-engineered from two annotated guide and
+  target pairs. Forty-eight combinations of strand, phase, complement, swap and direction were
+  tested against both pairs. Four recover both, and those four collapse to two that cannot be
+  told apart on the evidence available.</p>
+  <p>Running the resulting search over the corpus produced <b>658 guide hits that fall inside a
+  coding sequence</b>. Of those, <b>656, or 99.70 per cent, place the guide's skipped base at
+  codon position 3</b> of the target gene's reading frame. The null is one in three.</p>
+  <div class="note">
+    <p>Reading frames were never used in the search. The scan is pure sequence matching and has
+    no idea where a gene starts or which way it runs, so the register cannot have been put in by
+    the method. After collapsing hits that share an element lineage this is about 29 of 30
+    independent sites, or 62 of 63 at one observation per lineage.</p>
+  </div>
+  <p>The wobble base is the one a synonymous substitution is free to change. A guide that reads
+  the first two bases of each codon and skips the third is reading the part of the gene that
+  cannot drift without changing the protein. That is the clearest functional statement this
+  survey produced, and it came out of an untargeted scan.</p>
+  <p>Specificity was checked against 2,740 composition-matched decoy guide series. Not one decoy
+  reaches even ten specified positions anywhere in the local 35.3 Mb, and real targets occur at
+  one copy per genome. Lengthening the guide does not help, since the false discovery rate is
+  flat to worse with length, running 0.119 at twelve specified positions and 0.377 at sixteen.</p>
+  <p class="file">Ranked candidate loci:
+  <a href="data/cm_hunt_candidates.tsv" target="_blank" rel="noopener">data/cm_hunt_candidates.tsv</a> <span class="size">44
+  KB</span>.</p>
+</section>
+
+<section>
+  <h2><span class="num">05</span>What the satellite guides match</h2>
+  <p>Of the 40 satellite-resident loci, 27 carry the same guide series, S039, which is the array
+  on <code>NZ_CP053245</code>. Its only strong match in the corpus is not a gene. It is a roughly
+  42 bp intergenic palindrome of the REP and BIME class, present at 28 to 42 copies per genome in
+  <b>5,522 of 5,585 genomes</b>, and <b>0 of 17 hits fall inside a coding sequence</b>.</p>
+  <p>This was logged as an oddity when it appeared. Everything else the pipeline found sat inside
+  genes and read in the codon register described above, and here was a guide family pointing at
+  an intergenic repeat that nearly every genome carries hundreds of copies of. The intergenic
+  fraction alone was enough to mark it as a different kind of result from the others.</p>
+  <p>It is the same object that the F5 satellite solo vrRNAs turn out to target. The survey
+  reached it from the opposite end, starting from the guide series and asking what it matched
+  rather than starting from a REP consensus and asking what pointed at it.</p>
+  <div class="note">
+    <p>A separate search asked whether the
+    <code>NZ_CP053245</code> array points at phiSUSP1 under any of the 48 conventions. Best exact
+    run is 6 against a chance expectation of 4.8, and no match at all in 145 <i>Escherichia</i>
+    phages at run 10 or longer. The guide does not read SUSP1, which is consistent with it
+    reading REP instead.</p>
+  </div>
+  <p class="file">The lab's own annotation of that array, extracted machine-readably:
+  <a href="data/lab_annotations.json" target="_blank" rel="noopener">data/lab_annotations.json</a> <span class="size">49 KB, 3
+  documents, 203 annotations</span>.</p>
+</section>
+
+<section>
+  <h2><span class="num">06</span>The SUSP1 clade</h2>
+  <p>Four phages in the SUSP1 clade carry the full locus in the same order, with two VIPR
+  associated proteins flanking the effector and a third downstream. The effector is 195 amino
+  acids in all four and scores 74.6 to 75.9 bits.</p>
+  <div class="scroll">
+  <table>
+    <caption>Effector identity against phiSUSP1, and guide sharing.</caption>
+    <thead><tr><th>Phage</th><th>Accession</th><th class="num">Vipr identity</th><th>Guides shared with phiSUSP1</th></tr></thead>
+    <tbody>
+      <tr><td>SUSP2</td><td><code>NC_028935.2</code></td><td class="num">100.0%</td><td>None</td></tr>
+      <tr><td><i>vB_EcoM_</i>Alf5</td><td><code>NC_031082.1</code></td><td class="num">97.9%</td><td>None</td></tr>
+      <tr><td><i>vB_EcoM-</i>VpaE1</td><td><code>NC_027337.1</code></td><td class="num">96.9%</td><td>None</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The effector is held fixed and the guides are replaced wholesale. SUSP2 has an effector
+  identical to phiSUSP1 at every residue and shares not one guide with it. Whatever is under
+  selection in this clade, it is the targeting and not the nuclease.</p>
+  <p>Two of the four, Alf5 and VpaE1, are cultured and orderable. Since each carries a complete
+  self-contained locus, a guide from one background can in principle be tested in another without
+  reconstructing the system from parts.</p>
+</section>
+
+<section>
+  <h2><span class="num">07</span>Looking for guides that point back at phage</h2>
+  <p>The satellites are targeted by phage VIPR. The obvious question is whether they answer in
+  kind, so satellite and prophage guides were scanned against phage sequence directly.</p>
+  <p>Nothing came back. Best exact run is 7 against a 145-phage panel covering 12.80 Mb, 5
+  against phiSUSP1, and 8 against the 239 satellites. The chance run over 13.15 Mb of viral
+  exposure is 6.56 specified positions, with two sites expected at run 7. The same guides reach
+  run 12 against host genomes.</p>
+  <div class="flag">
+    <p>This should be read as a search that was not powered to find its answer rather than as
+    evidence of absence. The chance run and the observed run are the same number. Two things are
+    missing before a null here means anything. There is no guide-to-phage positive control
+    anywhere in the project, so there is no way to show the search would find a real hit. And
+    only Phase 0 of the counter-targeting plan was ever run, which is the scan of phiSUSP1's own
+    two arrays.</p>
+  </div>
+  <p class="file">Counter-targeting scripts:
+  <a href="scripts/00_fetch_target.py" target="_blank" rel="noopener">scripts/00_fetch_target.py</a> and
+  <a href="scripts/01_scan_arrays.py" target="_blank" rel="noopener">scripts/01_scan_arrays.py</a>. The plan they implement is
+  in the <code>susp1-satellite-santi-collab</code> repository.</p>
+</section>
+
+<section>
+  <h2><span class="num">08</span>Where things are</h2>
+  <p>Everything cited above is in this repository, so none of it depends on a machine or a
+  cluster account.</p>
+  <div class="scroll">
+  <table>
+    <caption>Scripts.</caption>
+    <thead><tr><th>File</th><th class="num">Size</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td class="file"><a href="scripts/satellite.py" target="_blank" rel="noopener">satellite.py</a></td><td class="num">26 KB</td>
+        <td>The anchor-free detector. <code>find_vrrna_loci</code> takes a sequence and returns
+        vrRNA loci using the array and tail signature, with no <i>vipr</i> input of any kind</td></tr>
+      <tr><td class="file"><a href="scripts/vrrna_periodic.py" target="_blank" rel="noopener">vrrna_periodic.py</a></td><td class="num">4 KB</td>
+        <td>The period-5 array caller over four registers, scoring the longest consecutive run in
+        a sliding window</td></tr>
+      <tr><td class="file"><a href="scripts/vrrna.py" target="_blank" rel="noopener">vrrna.py</a></td><td class="num">80 KB</td>
+        <td>Array handling, scoring, and the shuffle nulls the counts are measured against</td></tr>
+      <tr><td class="file"><a href="scripts/crispr.py" target="_blank" rel="noopener">crispr.py</a></td><td class="num">35 KB</td>
+        <td>Repeat and spacer parsing shared with the array work</td></tr>
+      <tr><td class="file"><a href="scripts/reduce.c" target="_blank" rel="noopener">reduce.c</a></td><td class="num">2.7 KB</td>
+        <td>The frame reducer. It rewrites each sequence into the specified positions only, so a
+        fixed-string search can run over a whole database. This is what made the 160 Gbp scan
+        tractable, bringing it down to about 17 minutes across 48 workers</td></tr>
+      <tr><td class="file"><a href="scripts/stage1_fast.sbatch" target="_blank" rel="noopener">stage1_fast.sbatch</a></td><td class="num">1.6 KB</td>
+        <td>The job that runs the reducer over IMG/VR in two passes, filtering then pulling the
+        candidate sequences back out</td></tr>
+      <tr><td class="file"><a href="scripts/00_fetch_target.py" target="_blank" rel="noopener">00_fetch_target.py</a><br>
+        <a href="scripts/01_scan_arrays.py" target="_blank" rel="noopener">01_scan_arrays.py</a></td><td class="num">9 KB</td>
+        <td>Counter-targeting, Phase 0. Fetches the target and scans phiSUSP1's arrays</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="scroll">
+  <table>
+    <caption>Result tables.</caption>
+    <thead><tr><th>File</th><th class="num">Size</th><th>What is in it</th></tr></thead>
+    <tbody>
+      <tr><td class="file"><a href="data/satellites_final.tsv" target="_blank" rel="noopener">satellites_final.tsv</a></td><td class="num">40 KB</td>
+        <td>The 239 elements, one row each, with coordinates, host, GC deficit and gene content</td></tr>
+      <tr><td class="file"><a href="data/attb_states.tsv" target="_blank" rel="noopener">attb_states.tsv</a></td><td class="num">385 KB</td>
+        <td>Junction occupancy across 5,198 records</td></tr>
+      <tr><td class="file"><a href="data/cm_hunt_candidates.tsv" target="_blank" rel="noopener">cm_hunt_candidates.tsv</a></td><td class="num">44 KB</td>
+        <td>Ranked candidate loci from the guide-to-target search</td></tr>
+      <tr><td class="file"><a href="data/vipr_tail.sto" target="_blank" rel="noopener">vipr_tail.sto</a></td><td class="num">14 KB</td>
+        <td>The 179-sequence alignment behind the tail model, in Stockholm format with the
+        structure annotation</td></tr>
+      <tr><td class="file"><a href="data/tail_instances.tsv" target="_blank" rel="noopener">tail_instances.tsv</a></td><td class="num">75 KB</td>
+        <td>The 337 tail instances the model was built from, with family assignment</td></tr>
+      <tr><td class="file"><a href="data/lab_annotations.json" target="_blank" rel="noopener">lab_annotations.json</a></td><td class="num">49 KB</td>
+        <td>The lab's Geneious annotations on three satellite documents, 203 features, extracted
+        into a form a script can read</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Larger intermediate files stay on the cluster under the <code>doudna</code> group, which is
+  readable by anyone in the group. The genome inventories, the IMG/VR scan outputs and the
+  covariance model build directories are there. Nothing on this page needs them.</p>
+</section>
+
+<section>
+  <h2><span class="num">09</span>Open ends</h2>
+  <p>Three things were set up and never finished.</p>
+  <p><b>The nine partial loci have not been scored by codon register.</b> Nine of the 40
+  satellite loci have a candidate target that falls short of the length threshold. Since the
+  codon register is a far sharper discriminator than length, scoring those nine by register costs
+  nothing and would either promote them or rule them out. This needs no new search.</p>
+  <p><b>The 239-element census and the paper's curated set have never been compared.</b> They
+  were built for different purposes and over different corpora, and nobody has worked out which
+  elements are in both.</p>
+  <p><b>The guide-to-target convention is still underdetermined.</b> Two conventions remain that
+  cannot be distinguished on two annotated pairs. A table of every annotated guide and target
+  pair the lab holds, with coordinates and strand, would settle it outright, and every target
+  call in this survey rests on it.</p>
+</section>
+
+</main>
+
+<footer>
+  Work carried out 29 July to 20 September 2026. Page written 7 December 2026 on leaving the lab.
+  The step-by-step pipeline, the expansion pass and the audit are linked at the top. Scripts and
+  tables are in <code>scripts/</code> and <code>data/</code> in this repository.
+</footer>
+
+</div>
+<script>
+</script>
+</body>
+</html>
