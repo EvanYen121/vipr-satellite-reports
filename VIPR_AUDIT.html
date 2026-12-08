@@ -76,8 +76,7 @@
   @media(max-width:640px){.apphead,.wrap,footer{padding-left:16px;padding-right:16px}}
 .sitenav{position:sticky;top:0;z-index:60;background:var(--paper);
   border-bottom:1px solid var(--line2)}
-.sitenav-in{max-width:1180px;margin:0 auto;padding:9px 34px;display:flex;gap:2px 18px;
-  align-items:center;flex-wrap:wrap}
+.sitenav-in{max-width:1520px;margin:0 auto;padding:9px max(40px,env(safe-area-inset-left)) 9px max(40px,env(safe-area-inset-right));display:flex;gap:2px 18px;align-items:center;flex-wrap:wrap}
 .sitenav a{font:640 13px/1.7 inherit;color:var(--muted);text-decoration:none;white-space:nowrap}
 .sitenav a:hover{color:var(--ink)}
 .sitenav a[aria-current=page]{color:var(--teal);font-weight:750}

@@ -111,8 +111,7 @@ footer{max-width:1520px;margin:40px auto 0;padding:18px 40px 0;border-top:1px so
 @media(max-width:700px){.apphead,.page,footer{padding-left:16px;padding-right:16px}.card{flex-basis:300px}}
 .sitenav{position:sticky;top:0;z-index:60;background:var(--paper);
   border-bottom:1px solid var(--line2)}
-.sitenav-in{max-width:1520px;margin:0 auto;padding:9px 40px;display:flex;gap:2px 18px;
-  align-items:center;flex-wrap:wrap}
+.sitenav-in{max-width:1520px;margin:0 auto;padding:9px max(40px,env(safe-area-inset-left)) 9px max(40px,env(safe-area-inset-right));display:flex;gap:2px 18px;align-items:center;flex-wrap:wrap}
 .sitenav a{font:640 13px/1.7 inherit;color:var(--muted);text-decoration:none;white-space:nowrap}
 .sitenav a:hover{color:var(--ink)}
 .sitenav a[aria-current=page]{color:var(--teal);font-weight:750}
